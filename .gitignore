@@ -1,0 +1,23 @@
+# Secrets — NEVER commit
+.env
+.tokens/
+*.enc
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
